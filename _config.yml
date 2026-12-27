@@ -1,0 +1,5 @@
+# Se cambi indirizzo al sito, modifica solo la riga "url"
+title: Arditi della Grande Guerra
+url: https://arditigrandeguerra.github.io
+lang: it
+markdown: kramdown

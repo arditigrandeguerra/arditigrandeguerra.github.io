@@ -1,0 +1,62 @@
+---
+layout: null
+permalink: /robots.txt
+sitemap: false
+---
+# Mamma non piangere, c'e' l'avanzata
+# tuo figlio e' forte, su in alto il cuor!
+# Asciuga il pianto della fidanzata
+# che nell'assalto si vince o si muor!
+
+User-agent: *
+Disallow:
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: SeznamBot
+Disallow: /
+
+User-agent: Sogou
+Disallow: /
+
+User-agent: Spinn3r
+Disallow: /
+
+User-agent: coccoc
+Disallow: /
+
+User-agent: exabot
+Disallow: /
+
+User-agent: ezooms
+Disallow: /
+
+User-agent: fatbot
+Disallow: /
+
+User-agent: jikespider
+Disallow: /
+
+User-agent: psbot
+Disallow: /
+
+User-agent: sitebot
+Disallow: /
+
+User-agent: sosospider
+Disallow: /
+
+User-agent: voilabot
+Disallow: /
+
+User-agent: willybot
+Disallow: /
+
+User-agent: yodaobot
+Disallow: /
+
+User-agent: GermCrawler
+Disallow: /
+
+Sitemap: {{ site.url }}/sitemap.xml

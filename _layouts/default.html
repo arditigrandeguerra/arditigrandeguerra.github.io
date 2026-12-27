@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.seo_title | default: page.title | escape }}</title>
+{% if page.description and page.description != "" %}<meta name="description" content="{{ page.description | escape }}">
+{% endif %}{% if page.url == "/404.html" %}<meta name="robots" content="noindex">
+{% else %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{% endif %}<link rel="icon" type="image/png" href="/immagini/favicon.png">
+<link rel="stylesheet" href="/stile.css">
+</head>
+<body>
+<header>
+<a class="logo" href="/">{{ site.title }}</a>
+<nav aria-label="Menu principale">
+<a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+<a href="/chi-erano-gli-arditi/"{% if page.url == "/chi-erano-gli-arditi/" %} aria-current="page"{% endif %}>Chi erano gli Arditi</a>
+<a href="/storia-reparti-assalto/"{% if page.url == "/storia-reparti-assalto/" %} aria-current="page"{% endif %}>Storia dei reparti</a>
+<a href="/libri-sugli-arditi/"{% if page.url == "/libri-sugli-arditi/" %} aria-current="page"{% endif %}>Libri</a>
+<a href="/fonti-bibliografiche-arditi/"{% if page.url == "/fonti-bibliografiche-arditi/" %} aria-current="page"{% endif %}>Fonti</a>
+</nav>
+</header>
+<main>
+<h1>{{ page.title }}</h1>
+{{ content }}
+{% if page.url contains "/storia-reparti-assalto/" and page.url != "/storia-reparti-assalto/" %}<p><a href="/storia-reparti-assalto/">Torna all'elenco dei reparti</a></p>
+{% elsif page.url contains "/chi-erano-gli-arditi/" and page.url != "/chi-erano-gli-arditi/" %}<p><a href="/chi-erano-gli-arditi/">Torna a Chi erano gli Arditi</a></p>
+{% endif %}</main>
+<footer><a href="/mappa-del-sito/">Mappa del sito</a> <a href="/privacy-policy/">Privacy e cookie</a></footer>
+</body>
+</html>
