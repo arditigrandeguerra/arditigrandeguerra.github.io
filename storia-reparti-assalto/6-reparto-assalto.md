@@ -27,7 +27,7 @@ Nel mese di **dicembre 1917** il reparto è trasferito al **VI° Corpo d’Armat
 **POLLA Arduino**, da Venezia<br>
 MOVM (1918) – Tenente raggruppamento alpini, reparto assalto<br>
 *Ferito gravemente due volte nella stessa azione disdegnò ogni cura, animato dal solo pensiero di offrire alla patria ciò che ancora gli rimaneva di forze. Fulgida figura di eroe, rimase imperterrito sulla posizione sotto l'infuriare dell'ira nemica, esempio di meravigliosa tenacia, finché colpito una terza volta e gravemente, trascinato al posto di medicazione, trovava l'energia di gridare di voler tornare ancora tra i suoi soldati. Audace tra gli audaci, temprato dal pericolo mortale più volte affrontato, abituato a voler per sé l'impresa più rischiosa e più ardita, in tutti i combattimenti fu espressione di vero eroismo, trasfondendo col suo valoroso contegno, con la costante audacia la forza e l'energia nei suoi dipendenti.*<br>
-Ponte di Vidor, Monfenera, Asolone, 10 novembre - 10 dicembre 1917
+Ponte di Vidor, Monfenera, Asolone, 10 novembre - 20 dicembre 1917
 
 ## Eventi del 1918
 
