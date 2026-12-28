@@ -30,7 +30,7 @@ Anche in ottobre due azioni furono annullate e solo una venne attuata con l'atta
 Trasferito alla 4^ Armata, XXX° Corpo d'Armata, il III° Reparto d'Assalto si dissanguò nella conquista di Col del Cuc, di Monte Forcelletta (2^ compagnia) e dei Solaroli (1^ e 3^ compagnia), nel quadro delle azioni sul Grappa volte a distogliere l'attenzione del nemico dall'offensiva che stava per scatenarsi sul Piave. Nei tre giorni di combattimento le fiamme verdi persero 350 uomini di truppa e 19 ufficiali, tra cui il maggiore Dilaghi e il suo aiutante maggiore, tenente Bini, che però il 1° novembre riuscirono a liberarsi dalla prigionia.<br>
 I superstiti vennero accantonati a Trafoi, in Val Venosta.
 
-A seguito di alcune denunce per furto e atti di vandalici, onde evitare tensioni con la popolazione di lingua tedesca, il III° Reparto d'Assalto venne sciolto a metà gennaio 1919 e gli uomini inviati in vari reggimenti di alpini e di fanteria.
+A seguito di alcune denunce per furto e atti vandalici, onde evitare tensioni con la popolazione di lingua tedesca, il III° Reparto d'Assalto venne sciolto a metà gennaio 1919 e gli uomini inviati in vari reggimenti di alpini e di fanteria.
 
 * * *
 

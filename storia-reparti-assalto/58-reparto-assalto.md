@@ -11,7 +11,7 @@ Qui di seguito viene riportata una sintesi dei principali avvenimenti che lo han
 
 ## Eventi del 1918
 
-Questo reparti di Arditi - costituito dall'8^ Armata e posto sotto la direzione del **colonnello Giacchi** - nasce articolato su due nuclei alimentati da circa 40 uomini appartenenti al II° Reparto d'Assalto di Marcia. L'obiettivo è quello di costituire nel più breve tempo possibile almeno due compagnie complete di sezioni mitragliatrici, sezioni pistole-mitragliatrici, sezioni Stokes e lanciafiamme.
+Questo reparto di Arditi - costituito dall'8^ Armata e posto sotto la direzione del **colonnello Giacchi** - nasce articolato su due nuclei alimentati da circa 40 uomini appartenenti al II° Reparto d'Assalto di Marcia. L'obiettivo è quello di costituire nel più breve tempo possibile almeno due compagnie complete di sezioni mitragliatrici, sezioni pistole-mitragliatrici, sezioni Stokes e lanciafiamme.
 
 Il 22 giugno - una volta raggiunto il pieno organico - causa la necessità di riempire i vuoti aperti negli altri Reparti d'Assalto dalla recente **Battaglia del Solstizio**, il Comando Supremo decide di sciogliere l'intero LVIII° Reparto d'Assalto (25 giugno 1918).
 

@@ -11,7 +11,7 @@ Qui di seguito viene riportata una sintesi dei principali avvenimenti che lo han
 
 ## Eventi del 1917
 
-Nell'autunno del 1917 il I° Corpo d'Armata è schierato sul fronte del Cadore e del Comelico. Alle sue dipendenze c'è il V° Reparto d'Assalto (ovvero il futuro **[XXVII° Reparto d'Assalto](/storia-reparti-assalto/27-reparto-assalto/)**). Tra il 22 ed il 23 ottobre - dopo i combattimenti sul Monte Piana - quest'ultimo viene trasferito presso IX° Corpo d'armata (10 novembre).
+Nell'autunno del 1917 il I° Corpo d'Armata è schierato sul fronte del Cadore e del Comelico. Alle sue dipendenze c'è il V° Reparto d'Assalto (ovvero il futuro **[XXVII° Reparto d'Assalto](/storia-reparti-assalto/27-reparto-assalto/)**). Tra il 22 ed il 23 ottobre - dopo i combattimenti sul Monte Piana - quest'ultimo viene trasferito presso il IX° Corpo d'Armata (10 novembre).
 
 Il I° Corpo d'Armata rimane quindi privo della propria unità d'assalto. Il suo comandante - tenente generale Settimio Piacentini - chiede al comando della 2^ Armata (di cui era alle dipendenze) di poter costituire un **battaglione di Arditi**.
 
@@ -19,7 +19,7 @@ Il 19 dicembre il Comando Supremo approva la costituzione di un **reparto d'assa
 
 ## Eventi del 1918
 
-Il I° Corpo d'Amata torna in linea tra il 18 ed il 20 di marzo nel settore Osteria di Monfenera - Pederobba, sostituendo la 46^ Divisione *Chasseurs* francese e costituendo l'ala destra dell'armata del Grappa. Questo tratto del fronte risulta particolarmente delicato in quanto il suo sfondamento permetterebbe all'avversario di aggirare sia il Grappa sia la linea del Piave.
+Il I° Corpo d'Armata torna in linea tra il 18 ed il 20 di marzo nel settore Osteria di Monfenera - Pederobba, sostituendo la 46^ Divisione *Chasseurs* francese e costituendo l'ala destra dell'armata del Grappa. Questo tratto del fronte risulta particolarmente delicato in quanto il suo sfondamento permetterebbe all'avversario di aggirare sia il Grappa sia la linea del Piave.
 
 Il **X° Reparto d'Assalto** comincia ad operare all'inizio di maggio preparando ed eseguendo con fortuna alterna una serie di incursioni *mordi e fuggi* volte alla cattura di prigionieri. Questo tipo di azioni non viene mai effettuato da più di una compagnia e - ove possibile - sempre a seguito del tiro di distruzione e di ingabbiamento dell'artiglieria.
 
@@ -39,36 +39,35 @@ I tre tentativi non riusciti consentono tuttavia di tracciare un quadro relativa
 
 Fra le 23,45 e le 3,45 della notte sul 20 maggio è prevista l'incursione di una compagnia del X° composta da tre plotoni, una sezione pistole-mitragliatrici, una lanciafiamme ed infine un plotone dei fanti della Brigata Gaeta. A protezione dell'assalto viene messo un plotone del 144°, due del 143° ed altri due del 264°. Al fine di agire nel massimo silenzio - evitando i precedenti errori - viene dato l'ordine di non fare uso delle armi da fuoco e delle bombe a mano a meno di non essere sotto attacco.
 
-La compagnia del X° - agli ordini del **capitano Francesco Santoro** - è formata da 35 uomini suddivisi nei plotoni del tenente Blangini e dei sottotenenti Maida e Lavè. In questa formazione la compagnia arriva alle 23,40 a quota 262, da dove può osservare l'azione di distruzione delle batterie di medio calibro su Fener. Alle 23,45 gli Arditi si lanciano giù per il pendio per venir poi investiti dalle fucilate provenienti da una linea di piccoli posti (buche per tiratori). Gli ufficiali - come da ordini - lanciano in avanti i propri uomini evitando di rispondere al fuoco avversario. I tiratori nemici - davanti allo slancio del X° - iniziano una veloce ritirata verso la strada Fener Pederobba. Durante l'inseguimento la pattuglia di testa, guidata dal capitano Santoro, si ritrova isolata di un centinaio di metri venendo poi investita dal fuoco proveniente da una casa lungo la strada provinciale. Il gruppo del capitano Santoro viene attaccato da più lati e sia lui che il **sottotenente Giuseppe Maida** vengono feriti da schegge di bombe a mano. Il plotone si apre un varco riuscendo a ripiegare ma i due ufficiali vengono lasciati indietro e dati per morti.
+La compagnia del X° - agli ordini del **capitano Francesco Santoro** - è formata da 35 uomini suddivisi nei plotoni del tenente Blangini e dei sottotenenti Maida e Lavè. In questa formazione la compagnia arriva alle 23,40 a quota 262, da dove può osservare l'azione di distruzione delle batterie di medio calibro su Fener. Alle 23,45 gli Arditi si lanciano giù per il pendio per venir poi investiti dalle fucilate provenienti da una linea di piccoli posti (buche per tiratori). Gli ufficiali - come da ordini - lanciano in avanti i propri uomini evitando di rispondere al fuoco avversario. I tiratori nemici - davanti allo slancio del X° - iniziano una veloce ritirata verso la strada Fener - Pederobba. Durante l'inseguimento la pattuglia di testa, guidata dal capitano Santoro, si ritrova isolata di un centinaio di metri venendo poi investita dal fuoco proveniente da una casa lungo la strada provinciale. Il gruppo del capitano Santoro viene attaccato da più lati e sia lui che il **sottotenente Giuseppe Maida** vengono feriti da schegge di bombe a mano. Il plotone si apre un varco riuscendo a ripiegare ma i due ufficiali vengono lasciati indietro e dati per morti.
 
 Passata da poco l'una e fallita la sorpresa dell'attacco gli Arditi iniziano a ritirarsi procedendo a piccoli gruppi e portando appresso un prigioniero ungherese. Il ripiegamento termina verso le 4 del mattino con un totale di 10 dispersi - tra i quali il comandante Santoro e il sottotenente Maida - e quattro feriti.
 
 Nonostante l'accerchiamento del plotone di Maida ed il ripiegamento frazionato, i comandi si ritengono soddisfatti ed il **X° Reparto d'Assalto** può quindi riscattare i precedenti fallimenti.
 
-All'indomani dell'azione, il comandante della 4^ Armata **Generale Giardino**, davanti al X° e a due battaglioni della 70^ Divisione schierati in armi, decora con la medaglia d'argento al valor militare il capitano Santoro, il tenente Maida, il sergente Colangelo e l'ardito Zurini. Una medaglia di bronzo viene inoltre concessa ai due ufficiali superstiti e ad altri due Arditi del reparto.<br>
+All'indomani dell'azione, il comandante della 4^ Armata **Generale Giardino**, davanti al X° e a due battaglioni della 70^ Divisione schierati in armi, decora con la medaglia d'argento al valor militare il capitano Santoro, il sottotenente Maida, il sergente Colangelo e l'ardito Zurini. Una medaglia di bronzo viene inoltre concessa ai due ufficiali superstiti e ad altri due Arditi del reparto.<br>
 Si riportano di seguito le motivazioni delle medaglie d'argento:
 
 **SANTORO Francesco**<br>
 MAVM (1918) - Capitano reparto assalto<br>
-*Comandante di una compagnia d'assalto, attaccava una posizione nemica difesa da numerose forze, con animo deciso ed esemplare valore. Portatosi in testa all'avanguardia della colonna circondata da forze superiori, sotto violento fuoco nemico, non perdeva di mira il compito suo ed affermava ancora ai dipendenti di dovere e volere giungere a qualunque*<br>
-*costo alla meta. Cadeva nell'inseguire con parte dei suoi uomini i nemici fuggenti.*<br>
+*Comandante di una compagnia d'assalto, attaccava una posizione nemica difesa da numerose forze, con animo deciso ed esemplare valore. Portatosi in testa all'avanguardia della colonna circondata da forze superiori, sotto violento fuoco nemico, non perdeva di mira il compito suo ed affermava ancora ai dipendenti di dovere e volere giungere a qualunque costo alla meta. Cadeva nell'inseguire con parte dei suoi uomini i nemici fuggenti.*<br>
 Fener, 20 maggio 1918<br>
 Nota: dato per morto, viene catturato per poi rientrare in Italia al termine del conflitto, dopo un fallito tentativo di fuga.
 
 **MAIDA Giuseppe**, da Dinami (Catanzaro)<br>
 MAVM (1918) - Sottotenente reparto assalto<br>
-*Volontario in tute le azioni contro le posizioni nemiche. Comandante di avanguardia, in un'irruzione contro posizione tenuta da molte forze avversarie, si gettava con grande ardimento contro un posto nemico. Circondato da forze superiori, mirava a raggiungere lo scopo dell'azione nonostante il fuoco avversario, e cadeva accanto al suo capitano dando esempio di tenace valore.*<br>
+*Volontario in tutte le azioni contro le posizioni nemiche. Comandante di avanguardia, in un'irruzione contro posizione tenuta da molte forze avversarie, si gettava con grande ardimento contro un posto nemico. Circondato da forze superiori, mirava a raggiungere lo scopo dell'azione nonostante il fuoco avversario, e cadeva accanto al suo capitano dando esempio di tenace valore.*<br>
 Fener, 20 maggio 1918<br>
-Nota: dato per morto, viene catturato per poi rientrare in Italia al termine del conflitto .
+Nota: dato per morto, viene catturato per poi rientrare in Italia al termine del conflitto.
 
 **COLANGELO Antonio**, da Bagno, frazione Monticchio (Aquila)<br>
 MAVM (1918) - Sergente reparto assalto, n.18500 matricola<br>
 *Di avanguardia, in un'irruzione contro ben guardata posizione nemica, circondato da forze superiori, sotto violento fuoco, quantunque ripetutamente ferito, coadiuvava l'ufficiale comandante a respingere l'avversario e a mantenere la coesione fra i dipendenti, in difficilissime condizioni di terreno di combattimento, dando prova esemplare di costanza e valore.*<br>
-Fener. 20 maggio 1918
+Fener, 20 maggio 1918
 
 **ZURINI Giovanni**, da Magnano in Riviera, frazione Bueriis (Udine)<br>
 MAVM (1918) - Soldato reparto assalto, 4^ armata, n.77626 matricola<br>
-*In una irruzione contro posizione avversaria tenuta da forze superiori in numero, irrompe-va contro un posto nemico. Cadutogli accanto il capitano colpito da bomba nemica, cerca-va in ogni modo di portar via il corpo del superiore. Circondato ed afferrato da due nemici, ne uccideva uno e ne fugava l'altro, persistendo poi nel combattimento e dando esem-pio di grande valore personale.*<br>
+*In una irruzione contro posizione avversaria tenuta da forze superiori in numero, irrompeva contro un posto nemico. Cadutogli accanto il capitano colpito da bomba nemica, cercava in ogni modo di portar via il corpo del superiore. Circondato ed afferrato da due nemici, ne uccideva uno e ne fugava l'altro, persistendo poi nel combattimento e dando esempio di grande valore personale.*<br>
 Fener, 20 maggio 1918
 
 Proprio in questi giorni il Reparto cambia il numerale da X° a **I° Reparto d'Assalto** a seguito delle disposizioni del Comando Supremo che allinea il numerale dei reparti d'assalto a quello dei corpi d'armata di appartenenza.
@@ -77,9 +76,9 @@ Durante i giorni della **Battaglia del Solstizio** il reparto non ha modo di ent
 
 Il 22 giugno il I° Reparto d'Assalto viene trasferito al Corpo d'Armata A per andare a far parte della **[2^ Divisione d'Assalto](/storia-reparti-assalto/1-e-2-divisione-assalto/)** appena costituita (27 giugno 1918). Viene quindi inserito nel 5° Gruppo d'Assalto assieme al V° Reparto d'Assalto ed il XV° Battaglione Bersaglieri, prendendo posizione a Boccon, nei pressi di Vò Centro. Il passaggio alla grande unità prevede un nuovo ciclo d'addestramento il cui obiettivo è acquisire la capacità di operare in una dimensione non più legata al solo livello di compagnia o battaglione.
 
-II 13 settembre il I° Reparto d'Assalto lascia temporaneamente la divisione e viene trasportato a Obledo per compiere un'azione sull'Ornic, ovvero lo stesso settore dove ha già combattuto il maggio precedente. L'obiettivo è la cattura dei posti avanzati che gli austro-ungarici hanno posto lungo la sponda destra del torrente (costone di Casa Forzellette e Case Caola).
+Il 13 settembre il I° Reparto d'Assalto lascia temporaneamente la divisione e viene trasportato a Obledo per compiere un'azione sull'Ornic, ovvero lo stesso settore dove ha già combattuto il maggio precedente. L'obiettivo è la cattura dei posti avanzati che gli austro-ungarici hanno posto lungo la sponda destra del torrente (costone di Casa Forzellette e Case Caola).
 
-L'attacco - studiato con estrema attenzione e cura dal comandante del reparto **maggiore Luigi Guglieri** - viene prefissato per la notte sul 21 settembre e vi prendono parte la I^ Compagnia del **capitano Carletto** e la 3^ del **capitano Imbimbo** (ognuna composta da due plotoni e una sezione pistole-mitragliatrici).
+L'attacco - studiato con estrema attenzione e cura dal comandante del reparto **maggiore Luigi Guglieri** - viene prefissato per la notte sul 21 settembre e vi prendono parte la 1^ Compagnia del **capitano Carletto** e la 3^ del **capitano Imbimbo** (ognuna composta da due plotoni e una sezione pistole-mitragliatrici).
 
 Anche per questa incursione l'ordine è quello di osservare il massimo silenzio unito alla raccomandazione di privilegiare l'uso delle bombe a mano durante le fasi dell'attacco. La buona riuscita dell'azione viene però messa a rischio dall'inatteso intervento dell'artiglieria e dall'indecisione delle pattuglie della 3^ Compagnia che, al primo accenno di resistenza, rinunciano a portare l'attacco fino in fondo iniziando le fasi di ritirata su ordine del comandante. Alle 2,30 la 3^ Compagnia torna alle posizioni di partenza.
 
@@ -104,9 +103,9 @@ Da queste posizioni i due reparti d'assalto unitamente al XV° Battaglione Bersa
 
 Verso le 15, nei pressi della conca di Revine, la marcia viene interrotta da un fitto fuoco di mitragliatrici lasciate a copertura della ritirata nemica. Gli Arditi del I° Reparto d'Assalto ingaggiano quello che sarà l'ultimo combattimento della loro guerra, mettendo a tacere il nemico e catturando un cospicuo numero di prigionieri e mitragliatrici.
 
-Nella tarda sera del 30 ottobre gli Arditi arrivano a Serravalle dove rimangono fino al 2 novembre. In seguito il 5° Gruppo riprende la marcia verso Ponte delle Alpi, fermandosi però a Cadola a causa delle interruzioni stradali e della distruzione del ponte sul Piave. Nei giorni successivi viene raggiunta Longarone da dove il I° Reparto d'Assalto - distaccandosi dal 5° Gruppo - raggiunge Borca di Cadore. Quello stesso giorno viene firmato l'armistizio (4 novembre).
+Nella tarda sera del 30 ottobre gli Arditi arrivano a Serravalle dove rimangono fino al 2 novembre. In seguito il 5° Gruppo riprende la marcia verso Ponte nelle Alpi, fermandosi però a Cadola a causa delle interruzioni stradali e della distruzione del ponte sul Piave. Nei giorni successivi viene raggiunta Longarone da dove il I° Reparto d'Assalto - distaccandosi dal 5° Gruppo - raggiunge Borca di Cadore. Quello stesso giorno viene firmato l'armistizio (4 novembre).
 
-Nei giorni successivi la fine delle ostilità, gli Arditi del **I° Reparto d'Assalto** vengono impiegati per disciplinare l'afflusso dei prigionieri per poi essere nuovamente trasferiti, questa volta presso Colle Umberto dove vi rimangono fino alla fine di febbraio 1919. Il mese segna anche lo scioglimento del Reparto contestualmente a quello dell'intera 2^ Divisione d'Assalto.
+Nei giorni successivi alla fine delle ostilità, gli Arditi del **I° Reparto d'Assalto** vengono impiegati per disciplinare l'afflusso dei prigionieri per poi essere nuovamente trasferiti, questa volta presso Colle Umberto dove rimangono fino alla fine di febbraio 1919. Il mese segna anche lo scioglimento del Reparto contestualmente a quello dell'intera 2^ Divisione d'Assalto.
 
 Gli Arditi di tale reparto sono stati decorati con 10 medaglie d’argento al valor militare, 9 medaglie di bronzo al valor militare e 5 croci di guerra al valor militare. Il suo tributo di sangue è di 48 morti, 5 dispersi e 2 scomparsi.
 

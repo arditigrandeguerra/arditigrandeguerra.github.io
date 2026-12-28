@@ -17,7 +17,7 @@ L'afflusso importante di volontari permette di formare fin da subito 4 plotoni, 
 
 Dopo una settimana di addestramento presso la **scuola degli Arditi di Sdricca di Manzano** il reparto viene dislocato a Sutrio, nella valle del But, a sud di Paluzza.
 
-Durante i giorni dello **sfondamento di Caporetto**, il XII° Corpo d'Armata riceve l'ordine di ritirarsi verso le prealpi carniche. Dopo essersi attestato sulla linea Paularo - Paluzza - Dogna -Raccolana, il giorno 29 ottobre si porta sulla destra del Tagliamento al fine di tenere il più a lungo possibile questa linea e quella delle prealpi, da Casera Razzo fino a Trasaghis.
+Durante i giorni dello **sfondamento di Caporetto**, il XII° Corpo d'Armata riceve l'ordine di ritirarsi verso le prealpi carniche. Dopo essersi attestato sulla linea Paularo - Paluzza - Dogna - Raccolana, il giorno 29 ottobre si porta sulla destra del Tagliamento al fine di tenere il più a lungo possibile questa linea e quella delle prealpi, da Casera Razzo fino a Trasaghis.
 
 La notte sul 3 novembre la situazione precipita nuovamente a seguito del forzamento del Tagliamento (ponte Cornino) da parte della 55^ Divisione austro-ungarica. La ritirata italiana riprende così inesorabile.
 
@@ -27,7 +27,7 @@ Gli uomini di Danise si posizionano nella zona Monte Rest - Salpareit - Redona e
 
 Fino a questo momento il nemico non è stato particolarmente attivo, ma alle ore 21 gli Arditi del XVIII° Reparto d'Assalto e i bersaglieri del LVIII° Battaglione subiscono un durissimo attacco da parte della 55^ Divisione austro-ungarica nei pressi del ponte di Navarons perdendo non meno di 7 ufficiali e 100 uomini di truppa.
 
-Al mattino del 5 novembre l'avversario prende nuovamente l'iniziativa supportato dall'artiglieria. I bersaglieri - rimasti senza munizioni - si battano all'arma bianca, ma vengono accerchiati e totalmente annientati. Gli Arditi del XVIII° - sebbene dimezzati nel numero - riescono a rompere l'accerchiamento e a sfuggire al nemico.
+Al mattino del 5 novembre l'avversario prende nuovamente l'iniziativa supportato dall'artiglieria. I bersaglieri - rimasti senza munizioni - si battono all'arma bianca, ma vengono accerchiati e totalmente annientati. Gli Arditi del XVIII° - sebbene dimezzati nel numero - riescono a rompere l'accerchiamento e a sfuggire al nemico.
 
 Il ponte di Navarons passa così sotto il controllo nemico ed il gruppo tattico Danise si vede sbarrata la prevista via di ritirata lungo la strada Navarons - Andreis - Barcis.
 
@@ -45,7 +45,7 @@ A seguito della ritirata dietro la linea del Piave termina anche la breve vita d
 
 ## Eventi del 1918
 
-Il 1° Gennaio il **XVIII° Reparto d'Assalto della Zona Carnia** viene sciolto nei pressi di Crespano e i suoi Arditi superstiti confluiscono nel VI° Reparto d'Assalto.
+Il 1° gennaio il **XVIII° Reparto d'Assalto della Zona Carnia** viene sciolto nei pressi di Crespano e i suoi Arditi superstiti confluiscono nel VI° Reparto d'Assalto.
 
 Durante i suoi pochi mesi di vita, gli Arditi di tale reparto hanno guadagnato 1 medaglia d'argento al valore militare e 5 medaglie di bronzo al valor militare.
 

@@ -19,7 +19,7 @@ Discorso identico per quanto concerne la formazione della sezione lanciabombe St
 
 In merito a questo processo di formazione e selezione il **tenente generale Sagramoso** invita in prima persona i comandi a non ostacolare in alcun modo le richieste volontarie di trasferimento presso il reparto d'assalto, pratica alquanto comune presso i vari comandi che non vogliono privarsi dei loro uomini migliori.
 
-Il comando del LXIV° Reparto d'Assalto - affidato al **capitano Domenico Trombetti** - viene dislocato inizialmente a Crone, sul lago di Idro, e posto alle dipendenze della 21^ Divisone per quanto concerne gli aspetti disciplinari e amministrativi.
+Il comando del LXIV° Reparto d'Assalto - affidato al **capitano Domenico Trombetti** - viene dislocato inizialmente a Crone, sul lago di Idro, e posto alle dipendenze della 21^ Divisione per quanto concerne gli aspetti disciplinari e amministrativi.
 
 Il 21 giugno il reparto è ufficialmente costituito da 7 ufficiali e 282 uomini di truppa nella 1^ Compagnia (l'unica efficiente e con un discreto livello di preparazione) e 7 ufficiali e 123 uomini di truppa nella 2^ Compagnia. La 3^ Compagnia risulta ancora in formazione.
 

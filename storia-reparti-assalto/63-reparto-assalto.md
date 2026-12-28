@@ -22,9 +22,9 @@ La sua proposta è quella di prelevare gli uomini per la 1^ Compagnia dal VI° R
 
 Il processo di formazione continua quindi come previsto in fase iniziale e in data 20 giugno il **LXIII° Reparto d'Assalto** si presenta con una forza di 9 ufficiali e 295 uomini di truppa, ripartiti fra la 1^ Compagnia e le varie altre sezioni. All'appello mancano ancora le sezioni lanciafiamme, la 2^ e 3^ Compagnia.
 
-L'inizio della **Battaglia del Solstizio** segna le sorti di questo reparti di Arditi. I dubbi del comandante del XIII° Corpo d'Armata si rivelano infatti fondati e si decide pertanto di non attingere ulteriormente elementi dal VI° Reparto d'Assalto di Marcia.
+L'inizio della **Battaglia del Solstizio** segna le sorti di questo reparto di Arditi. I dubbi del comandante del XIII° Corpo d'Armata si rivelano infatti fondati e si decide pertanto di non attingere ulteriormente elementi dal VI° Reparto d'Assalto di Marcia.
 
-Al fine di ripianare le perdite subite sul Piave dalla divisione d'assalto, il 24 giugno il LXIII° Reparto d'Assalto parte in treno alla volta di Poiana Granfion per passare a disposizione del Corpo d'Armata d'Assalto. La 1^ Compagnia - assieme alla 1^ del **[LXIV° Reparto d'Assalto](/storia-reparti-assalto/64-reparto-assalto/)** - vanno a rafforzare il **[XXV° Reparto d'Assalto](/storia-reparti-assalto/25-reparto-assalto/)**. Ciò che rimane degli uomini viene poi smistato fra le compagnie degli altri reparti del Corpo d'Armata e per alimentare il Reparto d'Assalto di Marcia A.
+Al fine di ripianare le perdite subite sul Piave dalla divisione d'assalto, il 24 giugno il LXIII° Reparto d'Assalto parte in treno alla volta di Poiana Granfion per passare a disposizione del Corpo d'Armata d'Assalto. La 1^ Compagnia - assieme alla 1^ del **[LXIV° Reparto d'Assalto](/storia-reparti-assalto/64-reparto-assalto/)** - va a rafforzare il **[XXV° Reparto d'Assalto](/storia-reparti-assalto/25-reparto-assalto/)**. Ciò che rimane degli uomini viene poi smistato fra le compagnie degli altri reparti del Corpo d'Armata e per alimentare il Reparto d'Assalto di Marcia A.
 
 Venute meno le ragioni della sua stessa nascita, il LXIII° Reparto d'Assalto viene sciolto il 27 giugno 1918.
 

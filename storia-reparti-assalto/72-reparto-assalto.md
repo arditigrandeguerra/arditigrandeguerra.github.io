@@ -29,7 +29,7 @@ Durante le attività di attraversamento del Piave e di recupero degli Arditi blo
 
 Si propone l'annotazione del capitano Campagnone in merito all'azione sul colle:
 
-> "Nonostante l'ostinata resistenza la vetta del colle venne raggiunta, moti nemici in fuga furono inseguiti, presi e passati per le armi".
+> "Nonostante l'ostinata resistenza la vetta del colle venne raggiunta, molti nemici in fuga furono inseguiti, presi e passati per le armi".
 
 Il 30 ottobre il LXXII° Reparto d'Assalto viene richiamato a Pieve di Soligo dove si ricongiunge con gli altri Arditi del distaccamento di Cao Villa per riordinarsi.
 

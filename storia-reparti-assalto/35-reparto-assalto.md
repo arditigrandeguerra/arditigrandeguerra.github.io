@@ -11,15 +11,15 @@ Qui di seguito viene riportata una sintesi dei principali avvenimenti che lo han
 
 ## Eventi del 1918
 
-Il 15 marzo 1918 il **maggior generale Enesto Mombelli**, comandante della 35^ Divisione dislocata in Macedonia ed inquadrata nell'Armata Francese d'Oriente, chiede al Comando Supremo l'invio di una compagnia d'assalto oppure il permesso di costituirne una con elementi presi dalle brigate di fanteria alle sue dipendenze (Sicilia, Cagliari e Ivrea).
+Il 15 marzo 1918 il **maggior generale Ernesto Mombelli**, comandante della 35^ Divisione dislocata in Macedonia ed inquadrata nell'Armata Francese d'Oriente, chiede al Comando Supremo l'invio di una compagnia d'assalto oppure il permesso di costituirne una con elementi presi dalle brigate di fanteria alle sue dipendenze (Sicilia, Cagliari e Ivrea).
 
 In 15 mesi di immobilità del fronte, l'avversario è infatti riuscito a perfezionare la propria organizzazione difensiva rendendo estremamente difficile per il Regio Esercito l'attuazione di colpi di mano per la cattura di prigionieri.
 
-In aggiunta a questo ci si mette anche il terreno che pone seri ostacoli ad un pattugliamento aggressivo. La linea tenuta dalla divisione corre infatti nella sua parte orientale lungo i monti che tagliano con andamento est-ovet la grande ansa della Cerna. Le forze bulgare e tedesche - che occupano la linea di cresta di questi monti - hanno quindi la possibilità di dominare dall'alto le posizioni italiane.
+In aggiunta a questo ci si mette anche il terreno che pone seri ostacoli ad un pattugliamento aggressivo. La linea tenuta dalla divisione corre infatti nella sua parte orientale lungo i monti che tagliano con andamento est-ovest la grande ansa della Cerna. Le forze bulgare e tedesche - che occupano la linea di cresta di questi monti - hanno quindi la possibilità di dominare dall'alto le posizioni italiane.
 
 In risposta alla richiesta di Mombelli in data 27 marzo viene autorizzata la costituzione in loco del **XXVI° Reparto d'Assalto** con centro di mobilitazione il deposito del 61° Reggimento Fanteria. Questo è formato da tre plotoni fucilieri e lanciatori di bombe a mano, tre sezioni pistole-mitragliatrici, una sezione mitragliatrici Fiat-Revelli e una lanciafiamme. Il 22 aprile il reparto viene formalmente costituito e dislocato in un vallone a nord di Tepvaci, ribattezzato subito il *Vallone degli Arditi*.
 
-A seguito del 20 maggio il reparto viene ridenominato come **XXXV° Reparto d'Assalto** e la notte sul 29 riceve il suo battesimo del fuoco. Durante la notte tre pattuglie di Arditi tenta la cattura di un piccolo posto nemico ad occidente del contrafforte ovest di Quota 1050, ma l'operazione fallisce sul nascere per la mancata esplosione del tubo di gelatina che avrebbe dovuto aprire il passaggio nel reticolato.
+A seguito del 20 maggio il reparto viene ridenominato come **XXXV° Reparto d'Assalto** e la notte sul 29 riceve il suo battesimo del fuoco. Durante la notte tre pattuglie di Arditi tentano la cattura di un piccolo posto nemico ad occidente del contrafforte ovest di Quota 1050, ma l'operazione fallisce sul nascere per la mancata esplosione del tubo di gelatina che avrebbe dovuto aprire il passaggio nel reticolato.
 
 La sera del 26 giugno - alle 20.45 - dopo una breve preparazione di artiglieria, due pattuglie di Arditi escono dalle trincee per attaccare contemporaneamente il Piton Rocheux e il *"Castelletto"* di Quota 1050. Tuttavia il bombardamento di distruzione dei reticolati si rivela inefficace ritardando il momento dell'irruzione e vanificando l'intera operazione. Sul Piton Rocheux gli Arditi trovano le posizioni avanzate deserte, mentre sul *"Castelletto"* - dopo un breve scontro a distanza ravvicinata - gli assalitori sono costretti a ripiegare.
 
@@ -39,9 +39,9 @@ Sbarrata così la via da Monastir a Prilep, alla 35^ Divisione viene infine ordi
 
 Il 30 settembre arriva la notizia dell'armistizio con la Bulgaria e quindi anche Sop cade nelle mani alleate che fanno prigionieri tre generali, 240 ufficiali e 7.727 soldati oltre ad 8 cannoni e 70 mitragliatrici.
 
-La 35^ Divisione viene destinata in Bulgaria ad eccezione della Birgata Sicilia che viene inviata a Costantinopoli e della Brigata La Spezia che rimane a Prilep.
+La 35^ Divisione viene destinata in Bulgaria ad eccezione della Brigata Sicilia che viene inviata a Costantinopoli e della Brigata La Spezia che rimane a Prilep.
 
-Verso la metà di novembre il **XXXV° Reparto d'Assalto** - passato agli ordini del **capitano Giusto Farina** - viene dislocato a Kustendil (Bulgaria sud-occidentale) dove vi rimane fino allo scioglimento avvenuto il 20 febbraio 1919.
+Verso la metà di novembre il **XXXV° Reparto d'Assalto** - passato agli ordini del **capitano Giusto Farina** - viene dislocato a Kustendil (Bulgaria sud-occidentale) dove rimane fino allo scioglimento avvenuto il 20 febbraio 1919.
 
 Gli Arditi di tale reparto sono stati decorati con 3 medaglie d'argento al valor militare e 13 medaglie di bronzo al valor militare. Il suo tributo di sangue è di 17 morti e 1 disperso.
 
