@@ -46,7 +46,7 @@ Le eroiche 20 imprese che sono valse la MOVM sono state narrate sotto forma di r
 ## Scianna Ciro
 
 *Da Bagheria, soldato IX° Reparto d’Assalto, matricola 55451*<br>
-**Medaglia d’Oro al Valore Militare con la seguente motivazione:** soldato di altissimo ardimento, in aspra battaglia, sotto un micidialissimo tiro di fucileria e mitragliatrici nemiche e fra tragiche lotte corpo a corpo, portava con irresistibile slancio lo stendardo del Battaglione d’Assalto alla testa delle ondate, infiammando i compagni entusiasti del suo coraggio. Sulla vetta, raggiunta; colpito in pieno petto, cadeva nell'impeto della sua superbia audacia, dando al tricolore l’ultimo bacio ed alla Patria l’ultimo pensiero col grido di “Viva l’Italia!”<br>
+**Medaglia d’Oro al Valore Militare con la seguente motivazione:** soldato di altissimo ardimento, in aspra battaglia, sotto un micidialissimo tiro di fucileria e mitragliatrici nemiche e fra tragiche lotte corpo a corpo, portava con irresistibile slancio lo stendardo del Battaglione d’Assalto alla testa delle ondate, infiammando i compagni entusiasti del suo coraggio. Sulla vetta raggiunta, colpito in pieno petto, cadeva nell'impeto della sua superba audacia, dando al tricolore l’ultimo bacio ed alla Patria l’ultimo pensiero col grido di “Viva l’Italia!”<br>
 *Monte Asolone, 24 giugno 1918*<br>
 *(moto proprio di S.M. il Re 30 agosto 1918, B.U. Dispensa n. 63 del 27 settembre 1918)*
 
