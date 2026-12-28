@@ -17,7 +17,7 @@ Non coinvolto negli eventi seguiti alla rotta di Caporetto, essendo il III° Cor
 
 ## Eventi del 1918
 
-La notte sul 17 febbraio due plotoni furono impiegati in una piccola operazione su quota 1.100 di Val Giumella, ma il presidio era stato abbandonato proprio per evitare colpi di mano. Nonostante le continue sollecitazioni da parte del comando della 7^ Armata, la natura accidentata del terreno, la notevole distanza tra le linee e la scelta del nemico di ritirarsi nottetempo dai pochi avamposti, non consentivano azioni di sorpresa in quel settore d'alta montagna, dove il vero nemico era costituito dalle difficili condizioni climatiche.
+La notte sul 18 febbraio due plotoni furono impiegati in una piccola operazione su quota 1.100 di Val Giumella, ma il presidio era stato abbandonato proprio per evitare colpi di mano. Nonostante le continue sollecitazioni da parte del comando della 7^ Armata, la natura accidentata del terreno, la notevole distanza tra le linee e la scelta del nemico di ritirarsi nottetempo dai pochi avamposti, non consentivano azioni di sorpresa in quel settore d'alta montagna, dove il vero nemico era costituito dalle difficili condizioni climatiche.
 
 Solo a fine maggio fu possibile attuare un importante attacco nella zona d'alta quota del Tonale. Gli arditi dei battaglioni alpini espugnarono la vetta dello Zigolon (3.040 m.), le posizioni di Cresta del Marroccaro, Passo Presena e cima Presena e il giorno seguente, col concorso del III° Reparto d'Assalto, conquistarono prima il passo Paradiso e poi gli osservatori arroccati sulla cresta dei Monticelli.
 
@@ -27,10 +27,12 @@ Durante l'estate varie operazioni vennero sospese all'ultimo momento per le pegg
 
 Anche in ottobre due azioni furono annullate e solo una venne attuata con l'attacco della 1^ compagnia all'avamposto di quota 1.707 sul Costone del Mascio.
 
-Trasferito alla 4^ Armata, XXX° Corpo d'Armata, il III° Reparto d'Assalto si dissanguò nella conquista di Col del Cuc, di Monte Forcelletta (2^ compagnia) e dei Solaroli (1^ e 3^ compagnia), nel quadro delle azioni sul Grappa volte a distogliere l'attenzione del nemico dall'offensiva che stava per scatenarsi sul Piave. Nei tre giorni di combattimento le fiamme verdi persero 350 uomini di truppa e 19 ufficiali, tra cui il maggiore Dilaghi e il suo aiutante maggiore, tenente Bini, che però il 1° novembre riuscirono a liberarsi dalla prigionia.<br>
+Trasferito alla 4^ Armata, XXX° Corpo d'Armata, il III° Reparto d'Assalto si dissanguò nella conquista di Col del Cuc (2^ compagnia) e negli attacchi ai Solaroli (1^ e 3^ compagnia), nel quadro delle azioni sul Grappa volte a distogliere l'attenzione del nemico dall'offensiva che stava per scatenarsi sul Piave. Nei tre giorni di combattimento le fiamme verdi persero 350 uomini di truppa e 19 ufficiali, tra cui il maggiore Dilaghi e il suo aiutante maggiore, tenente Bini, che però il 1° novembre riuscirono a liberarsi dalla prigionia.<br>
 I superstiti vennero accantonati a Trafoi, in Val Venosta.
 
 A seguito di alcune denunce per furto e atti vandalici, onde evitare tensioni con la popolazione di lingua tedesca, il III° Reparto d'Assalto venne sciolto a metà gennaio 1919 e gli uomini inviati in vari reggimenti di alpini e di fanteria.
+
+Gli Arditi di tale reparto sono stati decorati con 29 medaglie d’argento al valor militare, 28 medaglie di bronzo al valor militare e 13 croci di guerra al valor militare. Il suo tributo di sangue è di 84 morti e 16 dispersi.
 
 * * *
 
