@@ -8,7 +8,7 @@ description: "In questa pagina trovi l'elenco di tutti i libri che trattano degl
 
 Dal termine della **Grande Guerra** ad oggi sono stati scritti oltre **280 libri sugli Arditi** dei Reparti d'Assalto italiani. Alcuni di questi libri sono ad oggi praticamente introvabili - *cose da collezionisti* - altri sono invece facilmente reperibili nelle librerie (specializzate e non), online e addirittura in formato *ebook*.
 
-Il Centenario della Prima Guerra Mondiale - nonché il centenario della fondazione dei Reparti d'Assalto 1917-2017 - ha contribuito alla diffusione, ristampa e scrittura ex-novo di molti libri e diari che trattano della storia degli Arditi del Regio Esercito italiano.
+Il Centenario della Prima Guerra Mondiale - nonché il centenario della fondazione dei Reparti d'Assalto 1917-2017 - ha contribuito alla diffusione, ristampa e scrittura ex novo di molti libri e diari che trattano della storia degli Arditi del Regio Esercito italiano.
 
 In questa pagina trovate un elenco - costantemente aggiornato - dei libri che parlano degli **Arditi della Grande Guerra**.
 
@@ -38,11 +38,11 @@ Il seguente elenco ci è stato gentilmente fornito da [**Antonio Mucelli**](http
 ## B
 
 -   Baccinelli Sonia, Baccinelli Natascia: *Guglielmo Baccinelli. Eroe della grande guerra. Storia di un alpino, ardito bresciano, della sua famiglia e del suo paese* \| Youcanprint, Aprile 2022
--   Baseggio Cristoforo: *La compagnia Arditi Baseggio 1915 –16* \| Ed.Pangrazzi e Pallavicini, Milano, 1923
+-   Baseggio Cristoforo: *La compagnia Arditi Baseggio 1915-16* \| Ed.Pangrazzi e Pallavicini, Milano, 1923
 -   Baseggio Cristoforo: *La compagnia della morte (seconda edizione riveduta)* \| Ist.Ed. Veneto, 1929
 -   Belletti Giulia e Carnoli Saturno: *L’Ardito. Vita provocatoria di Ferruccio Vecchi, ravennate, fondatore del fascismo* \| Edizioni Moderna, 2014. Ristampa di Bepi Magrin, 2019
 -   Belli Piero: *L'ultimo garibaldino (esploratori)* \| Unione Tipografica, Milano, 1920
--   Bellò Gianni e Capone Fulvio: *1915 -1918 dall'Adamello al Grappa. Cronaca fotografica dell'ardito Ettore Boschi* \| Edizioni Musei all'aperto Grande Guerra sul Monte Grappa, Giugno 2002
+-   Bellò Gianni e Capone Fulvio: *1915-1918 dall'Adamello al Grappa. Cronaca fotografica dell'ardito Ettore Boschi* \| Edizioni Musei all'aperto Grande Guerra sul Monte Grappa, Giugno 2002
 -   Bergna Angelo: *Inno delle Fiamme Nere. Parole del Sottotenente Gaetano Marino del 5° Battaglione d'Assalto* \| Officine G.Ricordi e C., Milano, 1918
 -   Berté Tiziano: *Il colpo di mano italiano alla Foraora. Monte Zugna - 23 maggio 1918* \| Museo Storico della Grande Guerra Rovereto, 1998
 -   Bertè Tiziano: *Arditi e Alpini sul Dosso Alto di Nago (1915-1918)* \| Museo Storico Italiano della Guerra, 2006
@@ -60,7 +60,7 @@ Il seguente elenco ci è stato gentilmente fornito da [**Antonio Mucelli**](http
 -   Brambilla Andrea e Mesturini Franco: *Ricami di guerra. Fregi e distintivi del Regio Esercito nel primo conflitto mondiale* \| Nonsolostoria edizioni, 2018
 -   Breccia Valfrido: *Pegna Piero - 1898 - 1918 (Ufficiale del XXVIII R.A.)* \| Società Dante Alighieri, primi anni '20
 -   Breda Claudio: *Falzè di Piave. 100 anni del monumento. La Piave. I caduti. I combattenti* \| De Bastiani Editore, Settembre 2025
--   Brighenti Angelo: *La vittoria di un popolo* \| G.B. Paravia eC. Ed., Torino
+-   Brighenti Angelo: *La vittoria di un popolo* \| G.B. Paravia e C. Ed., Torino
 -   Brustenga Antonio e Pinna Maurizio: *L'inizio di una leggenda. Gruppo Arditi Incursori Marina Militare - alla ricerca delle origini* \| A.N.A.I.M., Giugno 2018
 -   Bucci Fausto: *Mario Chierici dal 1915 al 1937: dalla prima guerra mondiale alla cancellazione dallo schedario degli oppositori del fascismo* \| L'alloro, Follonica, 2001
 -   Bungaro Antonio (Boran): *Dopo l'assalto. Quando l'onore non trovò più casa* \| Autoprodotto (Amazon), 2026
@@ -90,7 +90,7 @@ Il seguente elenco ci è stato gentilmente fornito da [**Antonio Mucelli**](http
 -   Chiesa Mario: *Noi marceremo armati coi nostri morti in testa* \| 1930
 -   Ciammitti Franco: *Il pescatore di squali. Dai campi di battaglia alla pace nel cuore* \| Italia Editrice New, Foggia, 2009
 -   Coletti Gino: *Due anni di passione ardita* \| A cura della libreria editrice de “l'ardito”, Milano, 1921
--   Colombini P. A . : *Alessandro Parisi, comandante dei reparti arditi d'Italia* \| M. Sejmand, Milano, 1939
+-   Colombini P.A.: *Alessandro Parisi, comandante dei reparti arditi d'Italia* \| M. Sejmand, Milano, 1939
 -   Cordenos Giuseppe: *La fotografia di guerra sul Piave. Da Caposile a Ponte di Piave le imprese dei decorati e degli arditi* \| Gaspari editore, 2005
 -   Cordova Ferdinando: *Arditi e legionari dannunziani* \| Marsilio editori, Padova, 1969
 -   Corsaro Gianni: *Arditi di guerra* \| Ardea, Milano, 1934. Seconda edizione 1935. Ristampa 2018, Casa editrice IL PRATO
@@ -101,7 +101,7 @@ Il seguente elenco ci è stato gentilmente fornito da [**Antonio Mucelli**](http
 
 ## D
 
--   Dagnino Piero: *Arditi: al Tenente Colonello Giovanni Messe degli Arditi d'Italia* \| Tipografia teatrale, Genova. S.d.
+-   Dagnino Piero: *Arditi: al Tenente Colonnello Giovanni Messe degli Arditi d'Italia* \| Tipografia teatrale, Genova. S.d.
 -   Dal diario di guerra del XIII Reparto d'Assalto: *Scegli o barbaro i tuoi curiazi* \| Tipografia Editrice F.lli Treu Moggio
 -   Dalmazzo Renzo: *I Bersaglieri nella Guerra Mondiale* \| Editore I. Cappelli, 1934. Ristampa febbraio 2018 Colorama, San Donà di Piave, in occasione del 66° Raduno Nazionale Bersaglieri (Centenario)
 -   Da Prato Mario: *Un soldato qualunque. Un Ardito al fronte 1917 - 1920. XXIV Reparto d’Assalto* \| Tralerighe libri Editore, Luglio 2021
@@ -121,7 +121,7 @@ Il seguente elenco ci è stato gentilmente fornito da [**Antonio Mucelli**](http
 
 ## F
 
--   Faconti Rino: *Il IX° Bataglione d’Assalto nella Battaglia del Giugno 1918 sul Grappa* \| Rizzoli, Milano, 1966
+-   Faconti Rino: *Il IX° Battaglione d’Assalto nella Battaglia del Giugno 1918 sul Grappa* \| Rizzoli, Milano, 1966
 -   Farina Salvatore: *Gli Arditi sul monte Gabriele, 4 settembre 1917* \| Collana i quaderni de “l'Ardito d'Italia” numero 1, 1938
 -   Farina Salvatore: *Le truppe d'assalto italiane* \| Tipografia Lavoro fascista, Roma, 1938. Ristampa Libreria Militare, Milano, 2005
 -   Farinelli Cesare, Pecchioli Morello: *Valeggio 1918: un’estate americana* \| Cierre Grafica, Verona, 2019
@@ -144,13 +144,13 @@ Il seguente elenco ci è stato gentilmente fornito da [**Antonio Mucelli**](http
 -   Gasparotto Luigi: *Diario di un fante (Rapsodie)* \| Treves, 1919. Ristampato ed arricchito nel 1924
 -   Gennari Ernesto: *Alla memoria di Italo Gennari, Capitano degli Arditi, ex volontario di guerra, decorato con tre medaglie d’argento (splendido soldato della libertà, la prosa della vita strappò l’anima poetica)* \| Trieste, 1924
 -   Gennero Carlo: *Padre Giuliani, Ardito* \| Libreria Editrice O.Mattalia, Torino, 1936
--   Genova Alberto: *Noi combattenti . A Caporetto e al Piave* \| Edizioni Canova. Prima edizione 1968. Seconda edizione arricchita 1969
+-   Genova Alberto: *Noi combattenti. A Caporetto e al Piave* \| Edizioni Canova. Prima edizione 1968. Seconda edizione arricchita 1969
 -   Genova Pierpaolo: *Zaino in spalla. Il diario della Grande Guerra di “Piero” Genova* \| Grafiche Antiga spa, Luglio 2021
 -   Giacomel Paolo e Basilio Di Martino: *Memorie di un Ardito 1916 - 1920. Dante Alfonso Mazzucato* \| Gaspari Editore, Agosto 2017
 -   Giannini Dante: *In memoria dell’eroe della 2^ Compagnia del 52° Reparto Alpino d’Assalto cap. Pietro Angiolo Giannini che il 17 giugno 1918 mosse per scacciare il nemico* \| Pubblicazione a cura del fratello Dante Giannini, Stabilimento tipografico E. Medici, Massa, 1919
 -   Gianturco Luigi Emanuele: *Sette giorni in Germania* \| Ravagnati editore, Milano, 1939
 -   Gianturco Luigi Emanuele: *Misticismo eroico* \| A.Mondadori editore, 1941
--   Giordani Antonio: *Il Reggimento San Marco . Memorie* \| Arti Grafiche Bertarelli, Milano, 1920
+-   Giordani Antonio: *Il Reggimento San Marco. Memorie* \| Arti Grafiche Bertarelli, Milano, 1920
 -   Giudici Paolo: *L'azione postbellica dell'arditismo* \| Ufficio Stampa e Propaganda F.N.A.I., Bologna, 1925
 -   Giudici Paolo: *Fiamme nere. Note di gloria e di passione* \| Cecconi, Firenze, 1920
 -   Giudici Paolo: *Reparti d'assalto* \| Alpes, Milano, 1928. Seconda edizione 1938
@@ -187,7 +187,7 @@ Il seguente elenco ci è stato gentilmente fornito da [**Antonio Mucelli**](http
 -   Lommi Ludovico (con prefazione di Paolo Volpato): *Da Bersagliere ad Ardito – nascita, vita e vicende del XXIII Reparto d'Assalto* \| Itinera Progetti (ristampa di: Diario di guerra di un bersagliere), 2007
 -   Longo Luigi Emilio: *Francesco Saverio Grazioli* \| S.M.E. Ufficio Storico, 1989
 -   Lucarelli Niccolò: *Gli Arditi 1916 - 1945* \| I libri di War Set n. 71, Delta Editrice, Agosto - Settembre 2022
--   Luzzatti (Ten. Colonn.) Giovanni battista: *Missioni speciali di guerra segreta. Libro IV. La missione speciale Tenente Arbeno D'Attimis e Tenente Max di Montegnacco* \| Istituto delle Edizioni Accademiche, Tipografia D. Del Bianco e figlio, Udine, 1939
+-   Luzzatti (Ten. Colonn.) Giovanni Battista: *Missioni speciali di guerra segreta. Libro IV. La missione speciale Tenente Arbeno D'Attimis e Tenente Max di Montegnacco* \| Istituto delle Edizioni Accademiche, Tipografia D. Del Bianco e figlio, Udine, 1939
 
 ## M
 
@@ -221,7 +221,7 @@ Il seguente elenco ci è stato gentilmente fornito da [**Antonio Mucelli**](http
 -   Morbini Franco: *La luce non passò. La storia romantica e dannata di un Bersagliere d'Assalto della Prima Guerra Mondiale, sul fronte dell'Isonzo, del Tagliamento e del Piave* \| Gilgamesh Edizioni, 2021
 -   Morbini Franco: *L'epopea di un Ardito* \| Gaspari Editore, Luglio 2024
 -   Morisi Paolo: *Fiamme Verdi. I Reparti d’Assalto alpini nella prima guerra mondiale: Adamello, Val Lagarina, Monte Pasubio, Monte Grappa, Altopiano dei Sette Comuni* \| Itinera Progetti, 2012
--   Morisi Paolo: *Hell in the trenches. Austro-Hungarian stormtroopers and Italian Arditi in the Great War* \| Helion &Company, Settembre 2018
+-   Morisi Paolo: *Hell in the trenches. Austro-Hungarian stormtroopers and Italian Arditi in the Great War* \| Helion & Company, Settembre 2018
 -   Morisi Paolo: *Guglielmo Bastia - l'Ardito di Crevalcore. II – III – V Reparto d'Assalto fra la Vallarsa ed il Piave* \| Associazione Storico Culturale Emilia Romagna al fronte, Novembre 2023
 -   Moscardi Giulio: *Storia di Giulio. Un ragazzo di Adria nella Grande Guerra* \| Autoprodotto, 2026
 -   Motzo Leonardo: *Gli intrepidi sardi della Brigata Sassari* \| Edizioni della Fondazione Il Nuraghe, Cagliari, 1930 (Ristampato nel 1980 e nel 2007 da Edizioni della Torre, Cagliari)
@@ -271,7 +271,7 @@ Il seguente elenco ci è stato gentilmente fornito da [**Antonio Mucelli**](http
 -   Ragno Giuseppe: *Ricordi di tre guerre. 18 mesi con la Brigata Catania*
 -   Ravizza Riccardo: *Da artigliere ad Ardito. Da Varese al Monte Grappa* \| Autoprodotto, Settembre 2019
 -   Reale Giacinto: *Arditi nel cuore - Da Fiume a Roma (1919-1922)* \| Edizioni Solfanelli, Marzo 2020
--   Regis Giulio: *Ricordando gli altri (1915 -1918)* \| Edizioni di Trentino, rivista della legione trentina, 1935
+-   Regis Giulio: *Ricordando gli altri (1915-1918)* \| Edizioni di Trentino, rivista della legione trentina, 1935
 -   Ribaudo Antonino: *Il battaglione della morte. Il XXIII reparto d'assalto Fiamme Rosse* \| Ricordi Pirola, Milano, 1919
 -   Ribaudo Antonino: *Gli arditi di guerra* \| Edito a cura dell'Associazione Nazionale Arditi di Guerra, Sede Bologna, 1955
 -   Robotti P.Filippo: *P.Reginaldo Giuliani Domenicano. Conferenza commemorativa* \| Amministrazione Stella ex San Domenico, Torino, 1936
@@ -286,7 +286,7 @@ Il seguente elenco ci è stato gentilmente fornito da [**Antonio Mucelli**](http
 -   Roseano Roberto: *Cuore Ardito. Piave – Libia – Fiume – Albania* \| Autoprodotto (Amazon), Agosto 2019
 -   Roseano Roberto, Stacconeddu Giampaolo: *Arditi Decorati e Caduti - Reparti d'Assalto, 1917-1920* \| Autoprodotto (Amazon), 2016
 -   Roseano Roberto: *II – XXII Reparto d'Assalto 1917 - 1920* \| Autoprodotto (Amazon), Ottobre 2018
--   Roseano Roberto, Bollini Giacomo: *Giovanni Degli Esposti – Diario di guerra 1915 -1945* \| Autoprodotto (Amazon), Febbraio 2020
+-   Roseano Roberto, Bollini Giacomo: *Giovanni Degli Esposti – Diario di guerra 1915-1945* \| Autoprodotto (Amazon), Febbraio 2020
 -   Roseano Roberto, Bollini Giacomo, De Alberti Enea, Gasparotto Battaglia Monica, Melis Antonio, Mucelli Antonio, Rosso Carlo Alberto, Spironelli Raffaello, Tormena Ezio e Volpato Paolo: *Arditi d'Oro. Le 20 Medaglie d'Oro al Valor Militare dei Reparti d'Assalto 1917-1918* \| Autoprodotto (Amazon), Dicembre 2018
 -   Roseano Roberto, Anelli Gianni, Bianchi Carlo, Bollini Giacomo, Cimmino Marco, Gasparotto Battaglia Monica, Giuriatti Loris, Melis Antonio, Mucelli Antonio, Pedri Paolo, Perissinotto Marino, Rosso Carlo Alberto, Stefani Federico, Volpato Paolo: *Arditi d'Argento. 20 Medaglie d'Argento al Valor Militare dei Reparti d'Assalto 1917-1918* \| Autoprodotto (Amazon), Giugno 2020
 -   Roseano Roberto: *Reparti d'Assalto* \| Ristampa del libro di Giudici Paolo, Autoprodotto (Amazon), Dicembre 2020
@@ -303,7 +303,7 @@ Il seguente elenco ci è stato gentilmente fornito da [**Antonio Mucelli**](http
 
 ## S
 
--   Sabatini Carlo: *Diario di guerra 1915 -1919* \| Edizione a cura di Roberto Roseano e Famiglia Sabatini, Autoprodotto (Amazon), Aprile 2018
+-   Sabatini Carlo: *Diario di guerra 1915-1919* \| Edizione a cura di Roberto Roseano e Famiglia Sabatini, Autoprodotto (Amazon), Aprile 2018
 -   Sales Nino: *Missioni speciali della Terza Armata* \| (I.D.E.A.) Istituto delle Edizioni Accademiche, Udine, 1940
 -   Sammarco Marcello: *L’Anima e l’Abisso* \| Facchi Editore, Milano, 23 giugno 1919
 -   Sbalchiero Sergio: *Un piccolo comune una grande guerra: il territorio altinate tra il 1915 e il 1918* \| Autoprodotto, Giugno 2019
@@ -332,7 +332,7 @@ Il seguente elenco ci è stato gentilmente fornito da [**Antonio Mucelli**](http
 -   Tenente anonimo: *Arditi in guerra* \| Marangoni (prima edizione), Milano, 1933. Seconda edizione Nordpress Edizioni, Chiari, 2000
 -   Tenente anonimo: *Racconti di guerra. Libro per ragazzi* \| Marangoni, 1934
 -   Tenente X (Cattaneo P.): *Come sanno combattere i soldati italiani* \| Tipografia Fumagalli, Monza. Edizioni Mundus, Milano, 1935
--   Tiretta Giovanni: *Ricordi di guerra 1915 -1918 – di Gualtiero Tiretta – Storia di un Ardito e della sua famiglia* \| Autoprodotto, 2014
+-   Tiretta Giovanni: *Ricordi di guerra 1915-1918 – di Gualtiero Tiretta – Storia di un Ardito e della sua famiglia* \| Autoprodotto, 2014
 -   Tramonti Nino: *Gli sports di guerra* \| Licinio Cappelli editore, Bologna, 1925
 
 ## U
@@ -349,8 +349,8 @@ Il seguente elenco ci è stato gentilmente fornito da [**Antonio Mucelli**](http
 -   Vecchi Ferruccio: *Arditismo civile* \| L'Ardita, Milano, 1920
 -   Vecchi Ferruccio: *Assalto* \| Libreria dell'Ardito, Milano, 1919
 -   Vecchi Ferruccio: *La tragedia del mio ardire* \| Arti grafiche italiane, Milano, 1923
--   Vianello G. : *Dal Montello a Vittorio Veneto: col Reparto d’Assalto attraverso la Piana della Sernaglia, fronte di rottura del 27 ottobre 1918* \| Ist. Tipografico editoriale, Lido di Venezia, 1968
--   Viola Ettore : *Vita di guerra* \| Danesi editore, 1952. Ristampa Gaspari Editore, 2008
+-   Vianello G.: *Dal Montello a Vittorio Veneto: col Reparto d’Assalto attraverso la Piana della Sernaglia, fronte di rottura del 27 ottobre 1918* \| Ist. Tipografico editoriale, Lido di Venezia, 1968
+-   Viola Ettore: *Vita di guerra* \| Danesi editore, 1952. Ristampa Gaspari Editore, 2008
 -   Violetta Giuseppe Antonio: *Ricordi di Guerra nei diari di Eleuterio Pescosolido e Ernesto Lucchetti* \| Edizioni La Lanterna Associazione Onlus, Maggio 2019
 -   Vitaliano Italo: *Parole di fede. Dall'epistolario di guerra dei fratelli Carlo, Vittorio e Lamberto De Bernardi* \| Sezione di Milano dell'Associazione Nazionale Combattenti, 1931
 -   Volpato Paolo: *Asolone, monte di fuoco. Alpini, Fanti e Arditi nell'anno della vittoria* \| Nordpress Edizioni, 2008
