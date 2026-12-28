@@ -8,7 +8,7 @@ description: "Scopri le motivazioni dei 20 Arditi della Grande Guerra che hanno 
 
 Si riportano qui sotto le 20 motivazioni delle medaglie d'oro al valor militare (MOVM) guadagnate dagli **[Arditi della Grande Guerra](/chi-erano-gli-arditi/)**.
 
-Le eroiche 20 imprese che sono valse la MOVM sono state narrate sotto forma di romanzo storico nel **libro** **"Arditi d'Oro: Le 20 Medaglie d'Oro al Valore Militare dei Reparti d'Assalto, 1917-18"** acquistabile su **[Amazon](https://www.amazon.it/Arditi-dOro-Medaglie-Militare-dAssalto/dp/1729739881/)** in formato Kindle o cartaceo e scritto dai seguenti 10 autori: Giacomo Bollini, Marco Cimmino, Enea De Alberti, Monica Gasparotto Battaglia, Antonio Melis, Antonio Mucelli, Roberto Roseano, Carlo Alberto Rosso, Raffaello Spironelli, Ezio Tormena e Paolo Volpato.
+Le eroiche 20 imprese che sono valse la MOVM sono state narrate sotto forma di romanzo storico nel **libro** **"Arditi d'Oro: Le 20 Medaglie d'Oro al Valore Militare dei Reparti d'Assalto, 1917-18"** acquistabile su **[Amazon](https://www.amazon.it/Arditi-dOro-Medaglie-Militare-dAssalto/dp/1729739881/)** in formato Kindle o cartaceo e scritto dai seguenti 10 autori: Giacomo Bollini, Enea De Alberti, Monica Gasparotto Battaglia, Antonio Melis, Antonio Mucelli, Roberto Roseano, Carlo Alberto Rosso, Raffaello Spironelli, Ezio Tormena e Paolo Volpato.
 
 **Indice**
 
@@ -92,7 +92,7 @@ Le eroiche 20 imprese che sono valse la MOVM sono state narrate sotto forma di r
 *Piave - Vittorio Veneto, agosto-ottobre 1918*<br>
 *(Regio Decreto 29 aprile 1923 - B.U. Dispensa n.21 del 13 aprile 1923)*
 
-## Ettore Viola
+## Viola Ettore
 
 *Da Fornoli di Villafranca Lunigiana (Massa e Carrara), capitano VI° Reparto d'Assalto*<br>
 **Medaglia d’Oro al Valore Militare con la seguente motivazione:** comandante di una compagnia d’arditi, la condusse brillantemente all'attacco di importanti posizioni, sotto l’intenso tiro di artiglieria e di mitragliatrici avversarie. Avute ingenti perdite nella compagnia, magnifico esempio di audacia e di ardimento, con un piccolo nucleo di uomini continuò nell'attacco e giunse per primo, con soli tre dipendenti, nella posizione da occupare. Caduti molti ufficiali di altri reparti sopraggiunti, assunse il comando di quelle truppe, e con esse e con i pochi superstiti della compagnia respinse in una notte ben 11 furiosi contrattacchi nemici, sempre primo alla lotta. Rimasto solo, circondato dagli avversari e fatto prigioniero, dopo tre ore si liberò con fulmineo e violento corpo a corpo con la scorta che lo accompagnava, e rientrato nelle nostre linee con mirabile entusiasmo riprese immediatamente il comando di truppe, respingendo con fulgida tenacia nuovi e forti contrattacchi del nemico, incalzandolo per lungo tratto di terreno e infliggendogli gravissime perdite.<br>
@@ -106,7 +106,7 @@ Le eroiche 20 imprese che sono valse la MOVM sono state narrate sotto forma di r
 *Falzè di Piave, 27-28 ottobre 1918*<br>
 *(Decreto Luogotenenziale 29 maggio 1919 - B.U. Dispensa n.35 del 30 maggio 1919)*
 
-## Angelo Parrilla
+## Parrilla Angelo
 
 *Da Longobucco (Cosenza), sottotenente VI° Reparto d'Assalto*<br>
 **Medaglia d’Oro al Valore Militare con la seguente motivazione:** chiesto ed ottenuto il comando della pattuglia di punta, composta da cinque arditi, alla testa di essa precedeva il proprio reparto d’assalto. Avuto sentore della presenza di imprecisate forze nemiche in un fabbricato, dopo averne mandato sollecito avviso al proprio comandante, risolutamente e per primo si slanciava nel fabbricato stesso, affrontandone con insuperabile audacia, a colpi di bomba a mano, i difensori di gran lunga più numerosi. Alla violenta reazione di questi, impegnava, insieme coi suoi, una accanita mischia, corpo a corpo, abbattendo un ufficiale avversario. Pugnalato a sua volta, continuava disperatamente, coi suoi arditi, nella strenua ed impari lotta, mettendo fuori combattimento numerosi nemici, finché crivellato di colpi, gloriosamente cadde, fulgido esempio di eroico valore.<br>
