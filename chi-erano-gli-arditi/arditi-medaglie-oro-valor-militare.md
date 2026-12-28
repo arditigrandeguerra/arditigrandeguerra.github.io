@@ -8,7 +8,7 @@ description: "Scopri le motivazioni dei 20 Arditi della Grande Guerra che hanno 
 
 Si riportano qui sotto le 20 motivazioni delle medaglie d'oro al valor militare (MOVM) guadagnate dagli **[Arditi della Grande Guerra](/chi-erano-gli-arditi/)**.
 
-Le eroiche 20 imprese che sono valse la MOVM sono state narrate sotto forma di romanzo storico nel **libro** ***"*****Arditi d'Oro: Le 20 Medaglie d'Oro al Valore Militare dei Reparti d'Assalto, 1917-18"** acquistabile su **[Amazon](https://www.amazon.it/Arditi-dOro-Medaglie-Militare-dAssalto/dp/1729739881/)** in formato Kindle o cartaceo e scritto dai seguenti 10 autori: Giacomo Bollini, Marco Cimmino, Enea De Alberti, Monica Gasparotto Battaglia, Antonio Melis, Antonio Mucelli, Roberto Roseano, Carlo Alberto Rosso, Raffaello Spironelli, Ezio Tormena e Paolo Volpato.
+Le eroiche 20 imprese che sono valse la MOVM sono state narrate sotto forma di romanzo storico nel **libro** **"Arditi d'Oro: Le 20 Medaglie d'Oro al Valore Militare dei Reparti d'Assalto, 1917-18"** acquistabile su **[Amazon](https://www.amazon.it/Arditi-dOro-Medaglie-Militare-dAssalto/dp/1729739881/)** in formato Kindle o cartaceo e scritto dai seguenti 10 autori: Giacomo Bollini, Marco Cimmino, Enea De Alberti, Monica Gasparotto Battaglia, Antonio Melis, Antonio Mucelli, Roberto Roseano, Carlo Alberto Rosso, Raffaello Spironelli, Ezio Tormena e Paolo Volpato.
 
 **Indice**
 
@@ -27,7 +27,7 @@ Le eroiche 20 imprese che sono valse la MOVM sono state narrate sotto forma di r
 *Da Milano, sottotenente complemento XVI° Battaglione d’Assalto*<br>
 **Medaglia d’Oro al Valore Militare con la seguente motivazione:** volontario fin dall'inizio della guerra, già due volte ferito, caduti due suoi fratelli sul campo, volle tornare ancora in prima linea. Comandante di un plotone d’assalto, alla testa dei suoi arditi, affrontava per primo e respingeva il nemico che, forte di numero, tentava forzare le nostre difese. Ferito, rifiutava ogni soccorso e continuava a guidare il proprio reparto in ostinati e ripetuti contrattacchi, finché, colpito nuovamente e a morte, baciava il sacro suolo della patria, e spirava incitando ancora una volta colla parola e col gesto i suoi che, esaltati dal fulgido esempio, coronavano l’azione con la vittoria.<br>
 *Gallio (Altipiano di Asiago), 10 novembre 1917*<br>
-*(D.L. 3 marzo 1918 - B.U. Dispensa n.14 del 8 marzo 1918)*
+*(D.L. 3 marzo 1918 - B.U. Dispensa n.14 dell'8 marzo 1918)*
 
 ## Sabatini Carlo
 
@@ -109,8 +109,8 @@ Le eroiche 20 imprese che sono valse la MOVM sono state narrate sotto forma di r
 ## Angelo Parrilla
 
 *Da Longobucco (Cosenza), sottotenente VI° Reparto d'Assalto*<br>
-**Medaglia d’Oro al Valore Militare con la seguente motivazione:** chiesto ed ottenuto il comando della pattuglia di punta, composta da cinque arditi, alla testa di essa precedeva il proprio reparto d’assalto. Avuto sentore della presenza di imprecisate forze nemiche in un fabbricato, dopo averne mandato sollecito avviso al proprio comandante, risolutamente e per primo si slanciava nel fabbricato stesso, affrontando ne con insuperabile audacia, a colpi di bomba a mano, i difensori di gran lunga più numerosi. Alla violenta reazione di questi, impegnava, insieme coi suoi, una accanita mischia, corpo a corpo, abbattendo un ufficiale avversario. Pugnalato a sua volta, continuava disperatamente, coi suoi arditi, nella strenua ed impari lotta, mettendo fuori combattimento numerosi nemici, finché crivellato di colpi, gloriosamente cadde, fulgido esempio di eroico valore.<br>
-*Castello di Susegana 29 ottobre 1918*<br>
+**Medaglia d’Oro al Valore Militare con la seguente motivazione:** chiesto ed ottenuto il comando della pattuglia di punta, composta da cinque arditi, alla testa di essa precedeva il proprio reparto d’assalto. Avuto sentore della presenza di imprecisate forze nemiche in un fabbricato, dopo averne mandato sollecito avviso al proprio comandante, risolutamente e per primo si slanciava nel fabbricato stesso, affrontandone con insuperabile audacia, a colpi di bomba a mano, i difensori di gran lunga più numerosi. Alla violenta reazione di questi, impegnava, insieme coi suoi, una accanita mischia, corpo a corpo, abbattendo un ufficiale avversario. Pugnalato a sua volta, continuava disperatamente, coi suoi arditi, nella strenua ed impari lotta, mettendo fuori combattimento numerosi nemici, finché crivellato di colpi, gloriosamente cadde, fulgido esempio di eroico valore.<br>
+*Castello di Susegana, 29 ottobre 1918*<br>
 *(Regio Decreto 7 settembre 1919 - B.U. Dispensa n.81 del 12 settembre 1919)*
 
 ## De Simone Ruggero
@@ -143,7 +143,7 @@ Le eroiche 20 imprese che sono valse la MOVM sono state narrate sotto forma di r
 
 ## Leonardi Vittorio
 
-Da Spezia (Genova), capitano XVIII° Reparto d’Assalto<br>
+*Da Spezia (Genova), capitano XVIII° Reparto d’Assalto*<br>
 **Medaglia d’Oro al Valore Militare con la seguente motivazione:** capitano in un reparto d’assalto, dotato di altissimo ardimento e di nobilissime virtù di patriota, in aspra lotta, sotto fuoco micidialissimo e in tragiche azioni di corpo a corpo, conquistava con i suoi arditi munitissima posizione nemica. Ferito alla testa, non si allontanava dal suo posto di combattimento, rimanendo sempre l’anima e la forza incitatrice per respingere reiterati contrattacchi nemici. Colpito mortalmente, non cessò d’incitare l’impeto dei suoi finché esalò l’ultimo respiro.<br>
 *Cima Pertica, 25 ottobre 1918*<br>
 *(Regio Decreto 23 gennaio 1921 - B.U. Dispensa n.4 del 28 gennaio 1921)*
@@ -164,4 +164,4 @@ Da Spezia (Genova), capitano XVIII° Reparto d’Assalto<br>
 
 ## Fonti Bibliografiche
 
--   Roseano Roberto, Bollini Giacomo, De Alberti Enea, Gasparotto, Battaglia Monica, Melis Antonio, Mucelli Antonio, Rosso Carlo Alberto, Spironelli Raffaello, Tormena Ezio e Volpato Paolo: *Arditi d’Oro. Le 20 Medaglie d’Oro al Valor Militare dei Reparti d’Assalto 1917-1918* \| CreateSpace, Amazon \| Dicembre 2018
+-   Roseano Roberto, Bollini Giacomo, De Alberti Enea, Gasparotto Battaglia Monica, Melis Antonio, Mucelli Antonio, Rosso Carlo Alberto, Spironelli Raffaello, Tormena Ezio e Volpato Paolo: *Arditi d’Oro. Le 20 Medaglie d’Oro al Valor Militare dei Reparti d’Assalto 1917-1918* \| CreateSpace, Amazon \| Dicembre 2018

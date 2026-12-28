@@ -28,10 +28,10 @@ Acclamazioni entusiastiche ed urla da far cadere il soffitto:<br>
 E canti e bottiglie, alla mensa, a decretare un trionfo.<br>
 L'indomani stesso, al comando di *"presentat-arm"*, gli Arditi gridarono per la prima volta il nuovissimo grido. Effetto sorprendente.<br>
 Messisi sulla via delle innovazioni, gli Arditi non si fermarono lì.<br>
-Il **capitano Anchise Pomponi**, ebbe la felice idea di sostituire al vecchio *"presentat-arm"* col moschetto, il gesto suggestivo del pugnale che si leva, balenando, nel pugno serrato.<br>
+Il **capitano Anchise Pomponi** ebbe la felice idea di sostituire al vecchio *"presentat-arm"* col moschetto, il gesto suggestivo del pugnale che si leva, balenando, nel pugno serrato.<br>
 La prova d'assieme della **compagnia Monte Piana** entusiasmò.<br>
-Freguglia inoltra senz'altro regolare domanda di autorizzazione al Comando del 27° Corpo d'Armata. La risposta non si fece attendere: lo *"A noi"* e il *"presenta-tarmi ardito"* ebbero così il riconoscimento ufficiale.<br>
-Nell'aprile, il Reparto si spostava a Solzano Veneto affiancandosi, per poco, al XIII° e all'VIII°.<br>
+Freguglia inoltra senz'altro regolare domanda di autorizzazione al Comando del 27° Corpo d'Armata. La risposta non si fece attendere: lo *"A noi"* e il *"presentat-arm ardito"* ebbero così il riconoscimento ufficiale.<br>
+Nell'aprile, il Reparto si spostava a Salzano Veneto affiancandosi, per poco, al XIII° e all'VIII°.<br>
 Qui l'entusiasmo e la bellezza degli Arditi di Freguglia operarono il contagio. Le innovazioni del XXVII° vennero adottate senza indugio.<br>
 E fu allora che il **colonnello Alessi**, capo del raggruppamento d'assalto, pervenne alla soppressione dell'*"ip ip ip"* (che si faceva ancora precedere al grido - per motivi di univocità - quando non si presentavano le armi), sottolineando, in quella voce, la domanda:<br>
 \- *"A chi l'onore?"*<br>

@@ -29,7 +29,7 @@ In realtà la paternità dell'opera citata dal Manni è di C.Carelli e J.Weis, a
 > Oggi godi la bellezza<br>
 > De' tuoi rossi tulipani".
 
-A prendere le difese del Blanc ci pensa l'**Associazione Nazionale Alpini** che, nell'*Alpino* del 5 Aprile 1921, pubblica la seguente dichiarazione ufficiale:
+A prendere le difese del Blanc ci pensa l'**Associazione Nazionale Alpini** che, nell'*Alpino* del 5 aprile 1921, pubblica la seguente dichiarazione ufficiale:
 
 > "La canzone, opera di un laureando dell'Ateneo Torinese, il signor Blanc di Torino, venne da lui cantata per la prima volta nel 1910 a Bardonecchia, dove si svolgeva un Corso Skiatori al quale partecipava un ufficiale per ognuno dei reggimenti alpini, fra cui i viventi (allora sottotenenti, ora ufficiali superiori) Zamboni, Tessitore, Stampa, Carini, Bollea, ecc., che ne possono fare testimonianza. La canzone dello studente torinese piacque ai giovani ufficiali alpini, che, sciolto il Corso, la portarono e la popolarizzarono presso i rispettivi reggimenti. Notoriamente il Comandante del Corso, l'allora tenente Mantino, la portò al 5° Reggimento Alpini, ove le fanfare del Morbegno e del Vestone la posero subito in repertorio. Nelle gare internazionali militari di ski in Francia, a Canterets e a Lioran, i nostri alpini l'adottarono subito in forma quasi ufficiale".
 
@@ -39,7 +39,7 @@ Sempre il Giudici afferma che il merito di aver introdotto la canzone fra le fil
 > troni e popoli svegliò<br>
 > Italiani, al campo al campo (...)"
 
-Il **Canto degli Arditi** si diffonde alla velocità della luce a causa dell'elevato afflusso di soldati al campo di Sdricca (Manzano è ai tempi un'importante arteria stradale). Inoltre molti soldati che vengono scartati dagli Arditi perché non idonei tornano al loro reggimento di origine portando con se l'orecchiabile inno e contribuendo ulteriormente alla sua capillare diffusione.
+Il **Canto degli Arditi** si diffonde alla velocità della luce a causa dell'elevato afflusso di soldati al campo di Sdricca (Manzano è ai tempi un'importante arteria stradale). Inoltre molti soldati che vengono scartati dagli Arditi perché non idonei tornano al loro reggimento di origine portando con sé l'orecchiabile inno e contribuendo ulteriormente alla sua capillare diffusione.
 
 Il Giudici ancora una volta ci dà ulteriori dettagli affermando che il II° Reparto d'Assalto è il primo a cantare in faccia al nemico ***"Giovinezza"*** durante un'azione presso quota 800 dell'Altipiano della Bainsizza - tra Podlaka e Madani - il 29 settembre 1917.
 
@@ -48,9 +48,9 @@ A rendere l'origine del **Canto degli Arditi** ancora più fumosa ed incerta ci 
 > "Una sera, insieme al mio amico Massi Romolo di Roma, col quale formavo coppia, mi allontanai senza permesso dall'accampamento per recarmi a Vicenza. L'assenza fu notata dai superiori i quali ci punirono con cinque giorni di rigore. Rinchiusi in una cameretta quasi buia, sdraiati su poca paglia, rannicchiati nelle nostre coperte che mal ci difendevano dal freddo intenso, passammo mestamente la prima giornata (...) Udimmo da lontano il Reparto inquadrarsi per la consueta istruzione e partire cantando. Cantammo anche noi, forse per partecipare anche noi alla gioia dei compagni (...) Rimasi per qualche istante ad ascoltare. Poi ad un tratto chiesi a Massi la matita.<br>
 > Che cosa vuoi scrivere? - mi chiese.<br>
 > L'inno agli Arditi - risposi.<br>
-> (...) Trovai qualche cartolina in franchigia in parte già servite. Suglia angoli, disteso sulla poca paglia vergai: Del pugnale il fiero lampo. Della bomba il gran fragore.
+> (...) Trovai qualche cartolina in franchigia in parte già servite. Sugli angoli, disteso sulla poca paglia vergai: Del pugnale il fiero lampo. Della bomba il gran fragore.
 >
-> E così una parola io, una Massi, un verso io ed uno Massi componemmo l'inno (...) Scontata la punizione, ricopiammo l'inno e durante un'istruzione io lo consegnai al compianto Ten. Bonanni, mio comandante di plotone. Piacque, piacque molto; tanto che durante la mensa il Ten. Bonanni lo consegnò al Comandante del Reparto, l'indimenticabile Cap. Ugo Abbondanza. Questi chiamò me e Massi ed ebbe per entrambi parole di lode. Mancava però la musica. Provammo tutti i ritornelli delle canzoni più conosciute. Ma non ne trovammo uno adatto. Fu il Ten. Kunstermann che a San Giacomo in Lusiana, in attesa della brillante azione di Monte Val Bella, adattò le parole dell'inno ad una nostalgica canzone a noi poco nota: Giovinezza.
+> E così una parola io, una Massi, un verso io ed uno Massi componemmo l'inno (...) Scontata la punizione, ricopiammo l'inno e durante un'istruzione io lo consegnai al compianto Ten. Bonanni, mio comandante di plotone. Piacque, piacque molto; tanto che durante la mensa il Ten. Bonanni lo consegnò al Comandante del Reparto, l'indimenticabile Cap. Ugo Abbondanza. Questi chiamò me e Massi ed ebbe per entrambi parole di lode. Mancava però la musica. Provammo tutti i ritornelli delle canzoni più conosciute. Ma non ne trovammo uno adatto. Fu il Ten. Kunstermann che a San Giacomo in Lusiana, in attesa della brillante azione di Monte Val Bella, adattò le parole dell'inno ad una nostalgica canzone a noi poco nota: Giovinezza".
 
 Il mistero su chi realmente abbia introdotto e riadattato **_"Giovinezza"_** di Blanc e Oxilia fra gli Arditi dei Reparti d'Assalto rimane. Senza fare torto alcuno si può citare Roberto Roseano che nel suo *"L’Ardito. Romanzo storico"* dice:
 
@@ -108,7 +108,7 @@ Qui di seguito si riporta il testo che il **tenente colonnello Giuseppe Bassi** 
 > ho il pugnale del terrore<br>
 > pur se l'obice rimbomba<br>
 > non mi trema in petto il core<br>
-> la mia spendida bandiera<br>
+> la mia splendida bandiera<br>
 > è di un unico colore<br>
 > è una fiamma tutta nera<br>
 > che divampa in ogni cor!
@@ -122,6 +122,6 @@ Qui di seguito si riporta il testo che il **tenente colonnello Giuseppe Bassi** 
 
 ## Fonti Bibliografiche
 
--   Farina Salvatore: *Le truppe d’assalto italiane* \| Tipografia Lavoro fascista, Roma,1938. Ristampa Libreria Militare, Milano, 2005
+-   Farina Salvatore: *Le truppe d’assalto italiane* \| Tipografia Lavoro fascista, Roma, 1938. Ristampa Libreria Militare, Milano, 2005
 -   Roseano Roberto: *L’Ardito. Romanzo storico* \| Autoprodotto (Amazon), Marzo 2015. Dal 2017 Itinera Progetti
 -   Giudici Paolo: *Reparti d’assalto* \| Alpes, Milano, 1928. Seconda edizione 1938
