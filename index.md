@@ -12,7 +12,7 @@ La nascita dei **[Reparti d’Assalto italiani](/storia-reparti-assalto/)** è s
 
 Durante la Grande Guerra nessuno tra i corpi del Regio Esercito ha colpito l’immaginazione popolare quanto quello degli **Arditi**, rappresentando al tempo stesso una delle principali e più originali innovazioni militari dell’epoca, per addestramento, uniforme, armamento e tecnica di combattimento.
 
-A prova di questo basti citare gli **[oltre 200 libri sugli Arditi](/libri-sugli-arditi/)** che sono stati scritti a partire dalla fine della Grande Guerra fino ai giorni nostri.
+A prova di questo basti citare gli **[oltre 280 libri sugli Arditi](/libri-sugli-arditi/)** che sono stati scritti a partire dalla fine della Grande Guerra fino ai giorni nostri.
 
 Lo scopo di questo sito è raccogliere in formato digitale le incredibili gesta degli **Arditi dei Reparti d'Assalto** al fine di tramandarne il ricordo anche alle future generazione, rendendo così immortale la loro storia. Su queste pagine si vuole dare una risposta chiara, rigorosa e rispettosa ad una semplicissima domanda: **[chi erano gli Arditi della Grande Guerra?](/chi-erano-gli-arditi/)**
 
