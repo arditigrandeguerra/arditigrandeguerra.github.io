@@ -136,7 +136,7 @@ Il bollettino di guerra del 31 ottobre 1918 cita espressamente il reparto:
 
 > "La brigata Campania (135° e 136°), la VI brigata bersaglieri (8° e 13°), l'XI reparto d'assalto hanno meritato l'onore di particolare citazione."
 
-Per i combattimenti di questi giorni il capitano Contarella riceve la sua quarta medaglia di bronzo:
+Per i combattimenti di questi giorni viene conferita al capitano Contarella un'altra medaglia di bronzo:
 
 **CONTARELLA Gaetano**, da Vittoria (Siracusa)<br>
 MBVM (1920) – Capitano 11 reparto assalto<br>
