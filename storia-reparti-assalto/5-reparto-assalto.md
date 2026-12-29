@@ -50,7 +50,7 @@ Alle 5 gli Arditi cominciano a schierarsi, ma l'artiglieria nemica li precede co
 
 > "... ritengo che nemico avesse per stamattina deciso forte attacco che avrebbe avuto certamente esito più favorevole a suo riguardo se non fosse stato arrestato da inaspettata azione del battaglione d'assalto".
 
-I superstiti rientrano a Castelli. Il 5 dicembre i sei reparti d'assalto della 2^ Armata vengono radunati a Cartigliano, in provincia di Vicenza, e sciolti in quello stesso giorno. Con i circa 1.700 uomini scampati alla ritirata si ricostituiscono soltanto il **[I° Reparto d'Assalto](/storia-reparti-assalto/20-reparto-assalto/)** (poi XX°) e il **[II° Reparto d'Assalto](/storia-reparti-assalto/22-reparto-assalto/)** (poi XXII°).
+I superstiti rientrano a Castelli. Il 5 dicembre i sei reparti d'assalto della 2^ Armata vengono radunati a Cartigliano, in provincia di Vicenza, e sciolti in quello stesso giorno. Con i circa 1.700 uomini scampati alla ritirata si ricostituiscono soltanto il I° Reparto d'Assalto (poi **[XX°](/storia-reparti-assalto/20-reparto-assalto/)**) e il II° Reparto d'Assalto (poi **[XXII°](/storia-reparti-assalto/22-reparto-assalto/)**).
 
 ### La rinascita nella 1^ Armata
 
