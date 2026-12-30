@@ -90,13 +90,6 @@ Il maggiore decide allora di non aspettare oltre e alle 0.48 dell'8 giugno ordin
 
 Per sottrarsi al fuoco nemico il ritorno avviene a scaglioni lungo le pendici orientali di Monte Valbella, cambiando strada rispetto all'andata. Alle 2.30 l'azione è conclusa. Gli Arditi riportano nelle linee italiane 50 prigionieri - quasi tutti della 42^ Divisione Honved - e sei mitragliatrici. Le colonne d'attacco contano 2 morti e 22 feriti, mentre la rappresaglia dell'artiglieria austro-ungarica causa 11 morti e 47 feriti fra le truppe a presidio della prima linea.
 
-Il maggiore Moro-Lin viene decorato con la seguente motivazione:
-
-**MORO-LIN cav. Giorgio**, da Venezia<br>
-Maggiore cavalleria, reparto assalto<br>
-*Studiò e preparò con cura intelligente un ardito colpo di mano, e lo condusse con valore e perizia non comuni, riuscendo a prendere al nemico parecchi prigionieri, varie mitragliatrici, altre armi e munizioni.*<br>
-Monte Val Bella, 7 giugno 1918
-
 ### La battaglia del Solstizio a Fossalta
 
 L'8 giugno gli Arditi lasciano l'Altopiano di Asiago per entrare nella **[Divisione d'Assalto](/storia-reparti-assalto/1-e-2-divisione-assalto/)** del maggior generale Zoppi. Dall'11 giugno sono a Montegalda, fra Vicenza e Padova, dove formano il 2° Gruppo d'Assalto del colonnello Roberto Raggio assieme al **[XII°](/storia-reparti-assalto/12-reparto-assalto/)** e al **[XIV° Reparto d'Assalto](/storia-reparti-assalto/14-reparto-assalto/)**.
@@ -184,7 +177,7 @@ Il 12 settembre una dozzina di Arditi e alcuni ufficiali del XIII° disertano, a
 
 Il **XIII° Reparto d'Assalto** viene sciolto il 10 gennaio 1920 e i suoi uomini passano al **[XXII° Reparto d'Assalto](/storia-reparti-assalto/22-reparto-assalto/)**.
 
-Gli Arditi di tale reparto sono stati decorati con 89 medaglie d'argento al valor militare, 73 medaglie di bronzo al valor militare, 17 croci di guerra al valor militare e 1 nomina a Cavaliere dell'Ordine Militare d'Italia. Il suo tributo di sangue è di 131 morti e 38 dispersi.
+Gli Arditi del XIII° Reparto d'Assalto sono stati decorati con 89 medaglie d'argento al valor militare, 73 medaglie di bronzo al valor militare, 17 croci di guerra al valor militare e 1 nomina a Cavaliere dell'Ordine Militare d'Italia. Il suo tributo di sangue è di 131 morti e 38 dispersi.
 
 * * *
 
